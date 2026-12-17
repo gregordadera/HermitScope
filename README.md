@@ -2,12 +2,12 @@
 
 **Code intelligence for Rust over MCP.**
 
-> **Status: planned.** There is no code yet, and nothing to install. Star or watch this repository to hear when work
-> starts.
+> **Status: in development.** There is no release yet, and nothing to install. Star or watch this repository to
+> hear when the first version is out.
 
 ## What it is meant to become
 
-HermitScope is planned as a local [MCP](https://modelcontextprotocol.io) server for Rust projects. It will read a crate
+HermitScope is being built as a local [MCP](https://modelcontextprotocol.io) server for Rust projects. It will read a crate
 or a Cargo workspace and let your AI agent ask about its structure instead of searching through files:
 
 - which modules, structs, enums, traits and functions a project has, and where they are declared,
